@@ -298,3 +298,45 @@
   .magic-owl { left: auto; right: 118px; top: 34px; opacity: .95; transform: rotate(-6deg); }
   .magic-trail { display: none; }
 }
+
+/* ==========================================================================
+   Recuerdo en el dial (solo celular)
+   Letras chiquitas y semitransparentes, grabadas sobre la línea que separa FM y AM.
+   Queda DETRÁS de los números, las marcas y la aguja, y no recibe toques.
+   Para cambiar el texto: editar la línea "content". Para que se vea más o menos: el último número de rgba().
+   Tipografía: Cormorant Garamond Itálica (licencia OFL, libre) guardada en fonts/.
+   ========================================================================== */
+@font-face {
+  font-family: "RA Recuerdo";
+  src: url("fonts/cormorant-garamond-latin-600-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@media (max-width: 899px) {
+  .dial-glass::before {
+    content: "Recuerdo de 4° año de Informática · UEGP N° 172";
+    position: absolute;
+    /* de punta a punta de las escalas, sin pisar los rótulos FM / AM de la izquierda */
+    left: 46px;
+    right: 8px;
+    /* justo sobre la línea del medio: sigue funcionando si las bandas son de 31px o de 28px */
+    top: calc(50% - 1.8px);
+    transform: translateY(-50%);
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+    font-family: "RA Recuerdo", "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 600;
+    font-variant-numeric: lining-nums;
+    font-size: clamp(8px, 2.6vw, 10.5px);
+    letter-spacing: .07em;
+    line-height: 1;
+    color: rgba(255, 224, 155, .44);
+  }
+}

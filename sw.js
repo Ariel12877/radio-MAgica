@@ -1,7 +1,7 @@
 // Cada vez que subas cambios a GitHub, subí también este número (v60 → v61, etc.).
 // Si no cambia, el botón rojo de "Nueva actualización" no aparece.
 // (Ya no hace falta cambiar los "?v=" de los <script> y los <link>.)
-const CACHE = "radio-ar-v90";
+const CACHE = "radio-ar-v91";
 const ASSETS = [
   "./",
   "./index.html",
@@ -48,6 +48,7 @@ const ASSETS = [
   "./fonts/roboto-latin-500-normal.woff2",
   "./fonts/roboto-latin-700-normal.woff2",
   "./fonts/share-tech-mono-latin-400-normal.woff2",
+  "./fonts/cormorant-garamond-latin-600-italic.woff2",
   "./logos/am750.webp",
   "./logos/aspen.webp",
   "./logos/berlin.webp",
